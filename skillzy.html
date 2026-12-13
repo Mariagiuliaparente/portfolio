@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skillzy — Mariagiulia Parente</title>
+<meta name="description" content="Skillzy: progetto del portfolio di Mariagiulia Parente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="en" href="en/skillzy.html">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="index.html">Mariagiulia Parente</a>
+    <div class="nav-right">
+      <ul>
+        <li><a href="index.html#chi-sono">Chi sono</a></li>
+        <li><a href="index.html#tesi">Tesi</a></li>
+        <li><a href="index.html#progetti">Progetti</a></li>
+        <li><a href="index.html#competenze">Competenze</a></li>
+        <li><a href="index.html#contatti">Contatti</a></li>
+      </ul>
+      <div class="lang" aria-label="Lingua / Language"><a class="on" aria-current="true">IT</a><a href="en/skillzy.html" hreflang="en" lang="en">EN</a></div>
+    </div>
+  </div>
+</nav>
+
+<main class="detail">
+  <div class="wrap detail-top"><a class="back" href="index.html#progetti">← Torna al portfolio</a></div>
+
+<section class="project" id="skillzy" data-p="skillzy">
+  <div class="wrap">
+    <div class="project-hero reveal">
+      <span class="tag">01 · Product &amp; Business Design</span>
+      <h2>Skillzy</h2>
+      <div class="sub">Il marketplace AI dei servizi locali</div>
+      <p>Una piattaforma che mette in contatto chi cerca un servizio — idraulici, tutor, dog-sitter, fotografi, personal trainer — con i professionisti più adatti della propria zona. L'utente descrive il suo bisogno e l'intelligenza artificiale propone in pochi secondi i profili più compatibili. Insieme al mio team abbiamo seguito il progetto dall'idea alla demo web funzionante, passando per analisi di mercato, modello economico a 5 anni e strategia di lancio.</p>
+      <div class="meta">
+        <div><small>Contesto</small><span>Laboratorio Certificazioni AI 2026, IULM</span></div>
+        <div><small>Team</small><span>3 persone</span></div>
+        <div><small>Output</small><span>Web app demo, business plan, piano go-to-market</span></div>
+      </div>
+    </div>
+
+    <figure class="shot cover"><a href="https://skillzy-smart-connect.lovable.app/" target="_blank" rel="noopener" aria-label="Apri la web app demo (nuova scheda)" data-cursor="Demo"><img src="assets/img/skillzy-demo.jpg" alt="La schermata iniziale della web app demo" loading="lazy"></a><figcaption>La schermata iniziale della web app demo — clicca per aprirla ↗</figcaption></figure>
+
+    <div class="block reveal">
+      <h3><small>Il problema</small>Trovare un professionista è lento e incerto</h3>
+      <div class="body">
+        <p>Oggi trovare un professionista locale affidabile passa per passaparola, recensioni sparse e lunghe attese di preventivi. Abbiamo individuato tre frizioni: l'<strong>attesa</strong> (ore o giorni prima del primo contatto), l'<strong>asimmetria informativa</strong> (non si può verificare la reale competenza) e l'<strong>opacità del prezzo</strong>.</p>
+        <div class="stats" style="grid-template-columns:repeat(2,1fr);margin-bottom:16px">
+          <div class="stat"><b>5,17 mln</b><span>lavoratori autonomi in Italia, 2° Paese in Europa per incidenza</span></div>
+          <div class="stat"><b>1,38 mln</b><span>iscritti al settore artigiano, ancora poco digitalizzato</span></div>
+        </div>
+        <p>Le piattaforme esistenti usano l'AI solo in modo incrementale e mantengono il modello “richiesta → attesa preventivi”. Lì abbiamo visto lo spazio per un approccio <strong>AI-first</strong>: abbinamento e prezzo istantanei.</p>
+        <table>
+          <thead><tr><th>Piattaforma</th><th>AI matching</th><th>Verifica skill</th><th>Prezzo dinamico</th><th>Pagamento in-app</th></tr></thead>
+          <tbody>
+            <tr class="total"><td>Skillzy</td><td>Sì</td><td>Sì</td><td>Sì</td><td>Sì</td></tr>
+            <tr><td>ProntoPro</td><td>Parziale</td><td>No</td><td>No</td><td>No</td></tr>
+            <tr><td>TaskRabbit</td><td>Parziale</td><td>Parziale</td><td>No</td><td>Sì</td></tr>
+            <tr><td>Ernesto.it / Instapro</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>Cosa ho progettato</small>4 casi d'uso AI + un assistente</h3>
+      <div class="body">
+        <div class="grid2">
+          <div class="tile"><h4><span class="dot"></span>Smart Matching</h4><p>La richiesta del cliente viene trasformata in embedding e confrontata con i servizi offerti (similarità del coseno via pgvector). Il punteggio combina affinità semantica, distanza, recensioni, prezzo e disponibilità in una % di compatibilità.</p></div>
+          <div class="tile"><h4><span class="dot"></span>Skill Verification</h4><p>L'AI analizza profilo, portfolio, recensioni e certificati (anche via OCR) per assegnare livelli di affidabilità e badge come “Idraulico Verificato”.</p></div>
+          <div class="tile"><h4><span class="dot"></span>Trust &amp; Reputation</h4><p>Monitoraggio di prenotazioni, puntualità e tempi di risposta; rilevazione di anomalie come recensioni false e no-show; punteggio di reputazione dinamico 0–100.</p></div>
+          <div class="tile"><h4><span class="dot"></span>Dynamic Pricing</h4><p>Suggerisce al professionista una fascia di prezzo competitiva in base a domanda e offerta locale, categoria e stagionalità.</p></div>
+        </div>
+        <p style="margin-top:16px">A questi si aggiunge un <strong>chatbot di assistenza</strong> basato su LLM che spiega prenotazioni, pagamenti e commissioni e aiuta il cliente a descrivere meglio ciò che gli serve.</p>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>La demo</small>Dall'idea a un prodotto navigabile</h3>
+      <div class="body">
+        <p>Abbiamo realizzato con Lovable una web app dimostrativa che copre l'intero flusso: <strong>cerco → l'AI suggerisce i match → prenoto data e ora → pago e recensisco</strong>. Fin dall'accesso l'interfaccia si adatta al ruolo dell'utente:</p>
+        <div class="grid2" style="margin-bottom:16px">
+          <div class="tile"><h4><span class="dot"></span>Lato cliente</h4><p>Ricerca in linguaggio naturale, risultati ordinati per % di compatibilità, card con prezzo, stelle e badge, chat in tempo reale e prenotazione da calendario con i soli slot liberi.</p></div>
+          <div class="tile"><h4><span class="dot"></span>Lato professionista</h4><p>Registrazione dei servizi con tariffa suggerita dall'AI, badge di verifica 0–100, dashboard con richieste, guadagni e reputazione, abbonamento Pro e payout.</p></div>
+        </div>
+        <p>Il pagamento usa <strong>Stripe Connect</strong>: la carta viene autorizzata alla prenotazione, i fondi restano bloccati e l'addebito avviene solo a servizio completato e recensito, con split automatico tra professionista e piattaforma. È anche la nostra difesa contro la disintermediazione. Abbiamo poi documentato l'architettura a tre livelli, serverless e cloud-native.</p>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>Mercato e target</small>Un marketplace a due lati</h3>
+      <div class="body">
+        <p>Abbiamo analizzato il mercato dei servizi locali on-demand (segmento Online-to-Offline), dove convergono Future of Work, gig economy e digitalizzazione delle PMI. Abbiamo segmentato sia la domanda (per urgenza del bisogno, profilo demografico, tipo di servizio, sensibilità al prezzo) sia l'offerta (artigiani tradizionali, freelance digitali, micro-imprese), arrivando a quattro <strong>buyer personas</strong>, due per lato:</p>
+        <div class="grid2">
+          <div class="tile"><h4><span class="dot"></span>Giulia, 32 · cliente</h4><p>Professionista urbana a Milano: vuole risolvere un guasto subito, senza telefonate né prezzi opachi.</p></div>
+          <div class="tile"><h4><span class="dot"></span>Marco, 45 · cliente</h4><p>Padre di famiglia: cerca tutor e manutentori fidati e verificati, con continuità.</p></div>
+          <div class="tile"><h4><span class="dot"></span>Luca, 48 · professionista</h4><p>Idraulico poco digitale: vuole più lavoro in zona senza pagare contatti che non convertono.</p></div>
+          <div class="tile"><h4><span class="dot"></span>Sara, 27 · professionista</h4><p>Tutor e personal trainer freelance: cerca visibilità e prezzi sostenibili.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>Business model</small>Modello economico bottom-up a 5 anni</h3>
+      <div class="body">
+        <p>Abbiamo costruito un modello <strong>multi-revenue</strong> con tre flussi: commissione sulle transazioni (20% piano Free, 10% piano Pro, circa 15% effettivo), abbonamento Pro a €14,99/mese e servizi premium (Verifica Pro una tantum da €29–49 e Boost da €5–15 a settimana). Le proiezioni sono <strong>bottom-up</strong>: partono da 25 prenotazioni al mese al lancio e ne derivano GMV, ricavi e costi, così ogni valore è ricostruibile.</p>
+        <div class="stats">
+          <div class="stat"><b>€486k</b><span>ricavi nell'anno 5, l'anno del break-even</span></div>
+          <div class="stat"><b>+€65,8k</b><span>primo utile netto (anno 5)</span></div>
+          <div class="stat"><b>~€280k</b><span>fabbisogno di cassa massimo (fine anno 4)</span></div>
+          <div class="stat"><b>€57k</b><span>budget del primo anno</span></div>
+        </div>
+        <div class="bars" style="margin-top:20px">
+          <div class="bar"><span>Commissioni</span><div class="track"><div class="fill" style="width:70%"></div></div><b>70%</b></div>
+          <div class="bar"><span>Abbonamenti Pro</span><div class="track"><div class="fill" style="width:24%"></div></div><b>24%</b></div>
+          <div class="bar"><span>Verifica &amp; Boost</span><div class="track"><div class="fill" style="width:6%"></div></div><b>6%</b></div>
+        </div>
+        <p class="note">Composizione dei ricavi nell'anno 5. Ipotesi: ticket medio €80, crescita mensile decrescente dal +19% al +5%, conversione Free→Pro dal 4% al 16%.</p>
+        <p style="margin-top:16px">Il budget del primo anno va per il 53% al personale e per il 26% al marketing. Per renderlo verificabile lo abbiamo tradotto in <strong>KPI predittivi</strong>: circa 156 prenotazioni al mese entro dicembre, almeno l'80% di prenotazioni completate, risposta dei professionisti entro 24 ore in almeno l'85% dei casi, rating medio di almeno 4,2/5 e dispute sotto il 3%.</p>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>Go-to-market</small>Lancio hyper-local e supply-first</h3>
+      <div class="body">
+        <p>Per risolvere il problema “uovo e gallina” tipico dei marketplace abbiamo proposto un lancio concentrato: <strong>Milano e 2–3 categorie</strong> ad alta urgenza, reclutando prima i professionisti e poi attivando la domanda. “Meglio dominare un quartiere che essere irrilevanti in tutta Italia.”</p>
+        <ol class="steps">
+          <li><b>Pre-lancio (mesi −3 → 0)</b><span>Circa 20 professionisti con onboarding assistito, waitlist e partnership con CNA e Confartigianato.</span></li>
+          <li><b>Lancio (mesi 0 → 3)</b><span>Apertura su 3 categorie, incentivi per entrambi i lati, referral e supporto concierge.</span></li>
+          <li><b>Crescita (mesi 3 → 12)</b><span>Matching ottimizzato con dati reali, abbonamento Pro e garanzia sui pagamenti.</span></li>
+          <li><b>Scala (anno 2+)</b><span>Nuove città solo superate le soglie go/no-go: almeno 2 prenotazioni al mese per professionista, 30% di clienti di ritorno a 90 giorni, rating ≥ 4,3/5 e CAC entro 3 volte la prima transazione.</span></li>
+        </ol>
+        <p>Il marketing parla in modo diverso ai due lati: ai clienti vende “tempo e tranquillità” con search, social e creator locali; ai professionisti “più lavoro e controllo” tramite associazioni di categoria, contatto diretto e referral. Tra le idee creative: la video-sfida “del cronometro” contro il vecchio metodo dei preventivi e affissioni con QR code nei quartieri.</p>
+        <p>Abbiamo chiuso con un'analisi <strong>SWOT</strong> e una mappa dei rischi con le relative contromisure: tecnologia, costi di acquisizione, adozione, disintermediazione, privacy e AI Act, recensioni false.</p>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>Cosa ho imparato</small></h3>
+      <div class="body">
+        <div class="learned">
+          <ul>
+            <li>Tradurre un'idea in casi d'uso AI concreti e tecnicamente realizzabili.</li>
+            <li>Costruire un business plan bottom-up con ipotesi esplicite e verificabili.</li>
+            <li>Prototipare rapidamente con strumenti no-code/low-code e documentarne l'architettura.</li>
+            <li>Ragionare da product manager: utenti, metriche, rischi e priorità di lancio.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap pager">
+  <a class="prev" data-p="tesi" href="tesi.html"><small>← Precedente</small><b>Tesi di laurea</b></a>
+  <a class="next" data-p="guido" href="tutor-guido.html"><small>Successivo →</small><b>Tutor Guido</b></a>
+</div>
+</main>
+
+<footer id="contatti">
+  <div class="wrap">
+    <div class="eyebrow">Contatti</div>
+    <a class="footer-mega" href="mailto:mariagiulia.parente@outlook.it" data-cursor="✉"><span class="fm-text" data-text="Contattami!">Contattami!</span></a>
+    <p class="footer-sub">Parliamo di dati, AI e del prossimo progetto.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:mariagiulia.parente@outlook.it">mariagiulia.parente@outlook.it</a>
+      <a class="btn" href="https://linkedin.com/in/mariagiulia-parente" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+    <div class="copy">© 2026 Mariagiulia Parente · Milano, Italia</div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>

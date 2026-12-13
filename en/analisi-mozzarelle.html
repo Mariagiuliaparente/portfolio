@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market analysis of mozzarella — Mariagiulia Parente</title>
+<meta name="description" content="Market analysis of mozzarella: a project from the portfolio of Mariagiulia Parente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="it" href="../analisi-mozzarelle.html">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="index.html">Mariagiulia Parente</a>
+    <div class="nav-right">
+      <ul>
+        <li><a href="index.html#chi-sono">About</a></li>
+        <li><a href="index.html#tesi">Thesis</a></li>
+        <li><a href="index.html#progetti">Projects</a></li>
+        <li><a href="index.html#competenze">Skills</a></li>
+        <li><a href="index.html#contatti">Contact</a></li>
+      </ul>
+      <div class="lang" aria-label="Lingua / Language"><a href="../analisi-mozzarelle.html" hreflang="it" lang="it">IT</a><a class="on" aria-current="true">EN</a></div>
+    </div>
+  </div>
+</nav>
+
+<main class="detail">
+  <div class="wrap detail-top"><a class="back" href="index.html#progetti">← Back to portfolio</a></div>
+
+<section class="project" id="mozzarelle" data-p="data">
+  <div class="wrap">
+    <div class="project-hero reveal">
+      <span class="tag">03 · Data Analysis · Marketing Analytics</span>
+      <h2>Market analysis of mozzarella</h2>
+      <div class="sub">What really drives consumer choice?</div>
+      <p>A statistical analysis of the Italian mozzarella market comparing local products with two industrial brands, Granarolo and Francia. Starting from a telephone survey, we built a complete analytical journey: from data exploration to identifying the drivers of preference, all the way to strategic recommendations for each brand.</p>
+      <div class="meta">
+        <div><small>Team</small><span>3 people</span></div>
+        <div><small>Dataset</small><span>403 respondents · CATI survey</span></div>
+        <div><small>Methods</small><span>EDA, χ², ANOVA, PCA, multiple regression</span></div>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>The data</small>An independent-samples design</h3>
+      <div class="body">
+        <div class="stats">
+          <div class="stat"><b>403</b><span>respondents, each rating a single brand</span></div>
+          <div class="stat"><b>27</b><span>product attributes on a 1–9 Likert scale</span></div>
+          <div class="stat"><b>3</b><span>cases: Local (151), Francia (143), Granarolo (109)</span></div>
+          <div class="stat"><b>0</b><span>missing values</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>Exploratory analysis</small>Awareness, territory and preference</h3>
+      <div class="body">
+        <p>The <strong>χ² test</strong> (χ² = 334.5; p &lt; 0.0001) confirmed a strong link between brand and geographic area: Granarolo is rooted in the North (72% of mentions), Francia in the Centre (75%) and local products in the South (81%).</p>
+        <p><strong>ANOVA</strong> showed that local products are clearly preferred; repeating the test on the industrial brands alone, the difference disappears (p = 0.63): the real competition is local versus industrial, not between the two brands.</p>
+        <div class="bars" style="margin-top:20px">
+          <div class="bar"><span>Local products</span><div class="track"><div class="fill" style="width:92%"></div></div><b>8.30</b></div>
+          <div class="bar"><span>Francia</span><div class="track"><div class="fill" style="width:76%;opacity:.6"></div></div><b>6.83</b></div>
+          <div class="bar"><span>Granarolo</span><div class="track"><div class="fill" style="width:75%;opacity:.6"></div></div><b>6.77</b></div>
+        </div>
+        <p class="note">Average preference (1–9 scale). Actual consumption follows the same order: local 41%, Francia 23%, Granarolo 16%.</p>
+        <div class="gallery charts"><figure class="chart reveal"><div class="chart-box"><svg viewBox="0 0 400 240" role="img" aria-label="Bar chart of brand awareness" xmlns="http://www.w3.org/2000/svg"><title>Bar chart of brand awareness</title><line x1="48" x2="384" y1="210.0" y2="210.0" stroke="#e4ded3" stroke-width="1"/><text x="40" y="214.0" text-anchor="end" font-size="11" fill="#5f5a6b">0%</text><line x1="48" x2="384" y1="164.5" y2="164.5" stroke="#e4ded3" stroke-width="1"/><text x="40" y="168.5" text-anchor="end" font-size="11" fill="#5f5a6b">10%</text><line x1="48" x2="384" y1="119.0" y2="119.0" stroke="#e4ded3" stroke-width="1"/><text x="40" y="123.0" text-anchor="end" font-size="11" fill="#5f5a6b">20%</text><line x1="48" x2="384" y1="73.5" y2="73.5" stroke="#e4ded3" stroke-width="1"/><text x="40" y="77.5" text-anchor="end" font-size="11" fill="#5f5a6b">30%</text><line x1="48" x2="384" y1="28.0" y2="28.0" stroke="#e4ded3" stroke-width="1"/><text x="40" y="32.0" text-anchor="end" font-size="11" fill="#5f5a6b">40%</text><rect class="grow" style="--d:0ms" x="79.5" y="86.9" width="70" height="123.1" rx="6" fill="#975a0c" fill-opacity="0.45"/><text class="lbl" style="--d:500ms" x="114.5" y="78.9" text-anchor="middle" font-size="13" font-weight="600" fill="#1d1b26">27.1%</text><text x="114.5" y="230" text-anchor="middle" font-size="12" fill="#1d1b26">Granarolo</text><rect class="grow" style="--d:120ms" x="181.0" y="48.6" width="70" height="161.4" rx="6" fill="#975a0c" fill-opacity="0.45"/><text class="lbl" style="--d:620ms" x="216.0" y="40.6" text-anchor="middle" font-size="13" font-weight="600" fill="#1d1b26">35.5%</text><text x="216.0" y="230" text-anchor="middle" font-size="12" fill="#1d1b26">Francia</text><rect class="grow" style="--d:240ms" x="282.5" y="39.5" width="70" height="170.5" rx="6" fill="#975a0c" fill-opacity="1"/><text class="lbl" style="--d:740ms" x="317.5" y="31.5" text-anchor="middle" font-size="13" font-weight="600" fill="#1d1b26">37.5%</text><text x="317.5" y="230" text-anchor="middle" font-size="12" fill="#1d1b26">Local products</text><line x1="48" x2="384" y1="210" y2="210" stroke="#b9b0a2" stroke-width="1.2"/></svg></div><figcaption>Brand awareness: share of unprompted mentions by brand (n = 403)</figcaption></figure><figure class="chart reveal"><div class="chart-box"><svg viewBox="0 0 400 246" role="img" aria-label="Mosaic chart of mentions by area" xmlns="http://www.w3.org/2000/svg"><title>Mosaic chart of mentions by area</title><text x="36" y="210.0" text-anchor="end" font-size="11" fill="#5f5a6b">0%</text><text x="36" y="116.0" text-anchor="end" font-size="11" fill="#5f5a6b">50%</text><text x="36" y="22.0" text-anchor="end" font-size="11" fill="#5f5a6b">100%</text><rect class="grow" style="--d:0ms" x="44.0" y="70.7" width="71.9" height="134.3" rx="3" fill="#975a0c"/><text class="lbl" style="--d:600ms" x="80.0" y="141.9" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">72%</text><rect class="grow" style="--d:90ms" x="44.0" y="39.7" width="71.9" height="29.0" rx="3" fill="#d9a441"/><text class="lbl" style="--d:600ms" x="80.0" y="58.2" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">17%</text><rect class="grow" style="--d:180ms" x="44.0" y="19.0" width="71.9" height="18.7" rx="3" fill="#5f8a74"/><text x="80.0" y="224" text-anchor="middle" font-size="12" fill="#1d1b26">Granarolo</text><text x="80.0" y="238" text-anchor="middle" font-size="10" fill="#5f5a6b">n = 109</text><rect class="grow" style="--d:140ms" x="119.9" y="175.4" width="94.4" height="29.6" rx="3" fill="#975a0c"/><text class="lbl" style="--d:740ms" x="167.1" y="194.2" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">17%</text><rect class="grow" style="--d:230ms" x="119.9" y="34.8" width="94.4" height="138.7" rx="3" fill="#d9a441"/><text class="lbl" style="--d:740ms" x="167.1" y="108.1" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">75%</text><rect class="grow" style="--d:320ms" x="119.9" y="19.0" width="94.4" height="13.8" rx="3" fill="#5f8a74"/><text x="167.1" y="224" text-anchor="middle" font-size="12" fill="#1d1b26">Francia</text><text x="167.1" y="238" text-anchor="middle" font-size="10" fill="#5f5a6b">n = 143</text><rect class="grow" style="--d:280ms" x="218.3" y="190.8" width="99.7" height="14.2" rx="3" fill="#975a0c"/><rect class="grow" style="--d:370ms" x="218.3" y="170.9" width="99.7" height="17.9" rx="3" fill="#d9a441"/><rect class="grow" style="--d:460ms" x="218.3" y="19.0" width="99.7" height="149.9" rx="3" fill="#5f8a74"/><text class="lbl" style="--d:880ms" x="268.2" y="97.9" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">81%</text><text x="268.2" y="224" text-anchor="middle" font-size="12" fill="#1d1b26">Local</text><text x="268.2" y="238" text-anchor="middle" font-size="10" fill="#5f5a6b">n = 151</text><rect x="334" y="60" width="12" height="12" rx="3" fill="#5f8a74"/><text x="352" y="70" font-size="12" fill="#1d1b26">South</text><rect x="334" y="86" width="12" height="12" rx="3" fill="#d9a441"/><text x="352" y="96" font-size="12" fill="#1d1b26">Centre</text><rect x="334" y="112" width="12" height="12" rx="3" fill="#975a0c"/><text x="352" y="122" font-size="12" fill="#1d1b26">North</text></svg></div><figcaption>Mentions by geographic area: column width proportional to each brand's mentions</figcaption></figure></div>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>Dimensionality reduction</small>From 27 attributes to 6 factors</h3>
+      <div class="body">
+        <p>Using a rotated <strong>principal component analysis</strong>, we condensed the 27 attributes into 6 latent factors explaining <strong>72% of the variance</strong>:</p>
+        <div class="bars">
+          <div class="bar"><span>Taste</span><div class="track"><div class="fill" style="width:100%"></div></div><b>28%</b></div>
+          <div class="bar"><span>Appearance</span><div class="track"><div class="fill" style="width:46%"></div></div><b>13%</b></div>
+          <div class="bar"><span>Packaging</span><div class="track"><div class="fill" style="width:32%"></div></div><b>9%</b></div>
+          <div class="bar"><span>Nutrition</span><div class="track"><div class="fill" style="width:32%"></div></div><b>9%</b></div>
+          <div class="bar"><span>Distribution</span><div class="track"><div class="fill" style="width:29%"></div></div><b>8%</b></div>
+          <div class="bar"><span>Price</span><div class="track"><div class="fill" style="width:14%"></div></div><b>4%</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>Preference analysis</small>Taste dominates, price doesn't matter</h3>
+      <div class="body">
+        <p>A <strong>multiple linear regression</strong> model (R² = 0.625) measured the weight of each factor on overall preference:</p>
+        <div class="bars">
+          <div class="bar"><span>Taste</span><div class="track"><div class="fill" style="width:100%"></div></div><b>0.77</b></div>
+          <div class="bar"><span>Nutrition</span><div class="track"><div class="fill" style="width:48%"></div></div><b>0.37</b></div>
+          <div class="bar"><span>Appearance</span><div class="track"><div class="fill" style="width:44%"></div></div><b>0.34</b></div>
+          <div class="bar"><span>Packaging</span><div class="track"><div class="fill" style="width:10%"></div></div><b>0.07</b></div>
+          <div class="bar"><span>Distribution</span><div class="track"><div class="fill" style="width:9%;opacity:.5"></div></div><b>0.07</b></div>
+          <div class="bar"><span>Price</span><div class="track"><div class="fill" style="width:0%"></div></div><b>−0.04</b></div>
+        </div>
+        <p class="note">Regression coefficients. Distribution is borderline significant (p = 0.052); price is not significant.</p>
+        <p style="margin-top:16px">We then ran the model <strong>separately for each brand</strong>: for local products R² drops to 0.37, a sign that their preference also depends on “intangible” factors not measured in the questionnaire, such as ties to the territory.</p>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>Brand mapping and quadrant analysis</small>Three distinct positionings</h3>
+      <div class="body">
+        <div class="grid3">
+          <div class="tile"><h4><span class="dot"></span>Local products</h4><p><b>The quality leader.</b> Strongest precisely on taste, the most important factor: a genuine competitive advantage.</p></div>
+          <div class="tile"><h4><span class="dot"></span>Granarolo</h4><p><b>The industrial challenger.</b> Good on appearance, packaging and value, but weak on taste, the main driver.</p></div>
+          <div class="tile"><h4><span class="dot"></span>Francia</h4><p><b>The struggling follower.</b> Negative scores on almost every dimension and a risk of anonymity.</p></div>
+        </div>
+        <p style="margin-top:16px">By crossing factor importance with each brand's performance, we identified strengths, weaknesses and areas where investment should be reallocated.</p>
+        <div class="gallery charts"><figure class="chart reveal"><div class="chart-box"><svg viewBox="0 0 400 256" role="img" aria-label="Brand positioning map" xmlns="http://www.w3.org/2000/svg"><title>Brand positioning map</title><rect x="40" y="16" width="340" height="210" rx="10" fill="#fbf7f0" stroke="#e4ded3"/><rect x="210.0" y="16" width="170.0" height="105.0" fill="#975a0c" fill-opacity=".06"/><line x1="210.0" x2="210.0" y1="16" y2="226" stroke="#cfc6b8" stroke-dasharray="4 4"/><line x1="40" x2="380" y1="121.0" y2="121.0" stroke="#cfc6b8" stroke-dasharray="4 4"/><text x="210.0" y="248" text-anchor="middle" font-size="12" font-weight="600" fill="#5f5a6b">Appearance →</text><text x="26" y="121.0" text-anchor="middle" font-size="12" font-weight="600" fill="#5f5a6b" transform="rotate(-90 26 121.0)">Nutrition →</text><g class="pop" style="--d:0ms"><circle cx="278.0" cy="58.0" r="14" fill="#975a0c" fill-opacity=".92" stroke="#fff" stroke-width="2"/><text x="278.0" y="36.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1d1b26">Local products</text></g><g class="pop" style="--d:160ms"><circle cx="257.6" cy="106.3" r="14" fill="#d9a441" fill-opacity=".92" stroke="#fff" stroke-width="2"/><text x="277.6" y="111.3" text-anchor="start" font-size="12" font-weight="600" fill="#1d1b26">Granarolo</text></g><g class="pop" style="--d:320ms"><circle cx="101.2" cy="198.7" r="14" fill="#8c8478" fill-opacity=".92" stroke="#fff" stroke-width="2"/><text x="101.2" y="176.7" text-anchor="middle" font-size="12" font-weight="600" fill="#1d1b26">Francia</text></g></svg></div><figcaption>Brand map: how the brands are positioned on appearance and nutrition</figcaption></figure><figure class="chart reveal"><div class="chart-box"><svg viewBox="0 0 400 250" role="img" aria-label="Importance-rating matrix for Granarolo" xmlns="http://www.w3.org/2000/svg"><title>Importance-rating matrix for Granarolo</title><rect x="40" y="14" width="346" height="208" rx="10" fill="#fbf7f0" stroke="#e4ded3"/><rect x="213.0" y="118.0" width="173.0" height="104.0" fill="#b4432a" fill-opacity=".07"/><rect x="213.0" y="14" width="173.0" height="104.0" fill="#1f7a5a" fill-opacity=".07"/><line x1="213.0" x2="213.0" y1="14" y2="222" stroke="#cfc6b8"/><line x1="40" x2="386" y1="118.0" y2="118.0" stroke="#cfc6b8"/><text x="50" y="110.0" text-anchor="start" font-size="9.5" font-weight="600" letter-spacing=".08em" fill="#5f5a6b">REALLOCATE</text><text x="376" y="110.0" text-anchor="end" font-size="9.5" font-weight="600" letter-spacing=".08em" fill="#1f7a5a">STRENGTHS</text><text x="50" y="212" text-anchor="start" font-size="9.5" font-weight="600" letter-spacing=".08em" fill="#5f5a6b">LOW PRIORITY</text><text x="376" y="212" text-anchor="end" font-size="9.5" font-weight="600" letter-spacing=".08em" fill="#b4432a">CRITICAL WEAKNESSES</text><g class="pop" style="--d:0ms"><circle cx="139.9" cy="35.2" r="6" fill="#975a0c"/><text x="149.9" y="39.2" text-anchor="start" font-size="12" fill="#1d1b26">Price</text></g><g class="pop" style="--d:110ms"><circle cx="69.9" cy="44.4" r="6" fill="#975a0c"/><text x="79.9" y="59.4" text-anchor="start" font-size="12" fill="#1d1b26">Packaging</text></g><g class="pop" style="--d:220ms"><circle cx="79.4" cy="77.5" r="6" fill="#975a0c"/><text x="89.4" y="81.5" text-anchor="start" font-size="12" fill="#1d1b26">Nutrition</text></g><g class="pop" style="--d:330ms"><circle cx="238.4" cy="64.6" r="6" fill="#975a0c"/><text x="248.4" y="68.6" text-anchor="start" font-size="12" fill="#1d1b26">Appearance</text></g><g class="pop" style="--d:440ms"><circle cx="279.8" cy="134.6" r="6" fill="#975a0c"/><text x="269.8" y="138.6" text-anchor="end" font-size="12" fill="#1d1b26">Distribution</text></g><g class="pop" style="--d:550ms"><circle cx="349.7" cy="182.4" r="6" fill="#975a0c"/><text x="339.7" y="186.4" text-anchor="end" font-size="12" fill="#1d1b26">Taste</text></g><text x="213.0" y="242" text-anchor="middle" font-size="12" font-weight="600" fill="#5f5a6b">Importance →</text><text x="26" y="118.0" text-anchor="middle" font-size="12" font-weight="600" fill="#5f5a6b" transform="rotate(-90 26 118.0)">Rating →</text></svg></div><figcaption>Granarolo quadrant analysis: factor importance versus brand rating</figcaption></figure></div>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><small>Recommendations</small>From numbers to strategy</h3>
+      <div class="body">
+        <p>Industrial brands should <strong>shift resources towards sensory quality</strong>, reducing the emphasis on less relevant levers such as price and packaging. Local products, on the other hand, should consolidate their advantage by building on excellence and local identity, without competing on price.</p>
+        <div class="learned" style="margin-top:22px">
+          <h4>What I learned</h4>
+          <ul>
+            <li>Building a complete statistical analysis, from EDA to multivariate models.</li>
+            <li>Choosing the right test for each research question and interpreting the results.</li>
+            <li>Turning statistical output into insights and marketing recommendations.</li>
+            <li>Communicating quantitative results through data storytelling and visualisation.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap pager">
+  <a class="prev" data-p="guido" href="tutor-guido.html"><small>← Previous</small><b>Tutor Guido</b></a>
+  <a class="next" data-p="etsy" href="etsy.html"><small>Next →</small><b>Etsy</b></a>
+</div>
+</main>
+
+<footer id="contatti">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <a class="footer-mega" href="mailto:mariagiulia.parente@outlook.it" data-cursor="✉"><span class="fm-text" data-text="Contact me!">Contact me!</span></a>
+    <p class="footer-sub">Let's talk about data, AI and the next project.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:mariagiulia.parente@outlook.it">mariagiulia.parente@outlook.it</a>
+      <a class="btn" href="https://linkedin.com/in/mariagiulia-parente" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+    <div class="copy">© 2026 Mariagiulia Parente · Milan, Italy</div>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>
