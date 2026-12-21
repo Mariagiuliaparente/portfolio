@@ -547,3 +547,11 @@
   .skills > .tile:nth-child(4), .skills > .tile:nth-child(5){grid-column:span 3}
   @media (max-width:900px){.skills{grid-template-columns:1fr 1fr}.skills > .tile, .skills > .tile:nth-child(n){grid-column:auto}}
   @media (max-width:600px){.skills{grid-template-columns:1fr}}
+
+/* ===== RUOLO NEI PROGETTI + OBIETTIVO CHI SONO ===== */
+.project-hero .role{max-width:68ch;margin:26px 0 0;padding:16px 22px;background:var(--paper);border-left:3px solid var(--c);border-radius:0 16px 16px 0}
+.project-hero .role small{display:block;font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin-bottom:4px}
+.project-hero .role strong{display:block;font-family:Fraunces,serif;font-size:1.2rem;font-weight:500;color:var(--ink);margin-bottom:4px}
+.project-hero .role p{margin:0}
+.about .about-goal{margin-top:22px;padding-left:18px;border-left:3px solid var(--accent);font-family:Fraunces,serif;font-style:italic;font-size:1.18rem;line-height:1.5;color:var(--ink)}
+.about .about-goal strong{color:var(--accent);font-weight:500}
