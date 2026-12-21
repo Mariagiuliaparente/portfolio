@@ -543,8 +543,7 @@
 
   /* competenze: 3 riquadri sopra, 2 sotto */
   .skills{grid-template-columns:repeat(6,1fr)}
-  .skills > .tile{grid-column:span 2}
-  .skills > .tile:nth-child(4), .skills > .tile:nth-child(5){grid-column:span 3}
+  .skills > .tile{grid-column:span 3}
   @media (max-width:900px){.skills{grid-template-columns:1fr 1fr}.skills > .tile, .skills > .tile:nth-child(n){grid-column:auto}}
   @media (max-width:600px){.skills{grid-template-columns:1fr}}
 
